@@ -1,0 +1,8 @@
+node_modules/
+dist/
+deploy/
+.playwright-mcp/
+*.zip
+*.log
+Thumbs.db
+.DS_Store

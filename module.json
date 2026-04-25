@@ -1,0 +1,38 @@
+{
+  "id": "speech-to-text-fvtt",
+  "title": "Speech to Text FVTT",
+  "description": "Adds push-to-talk speech dictation for the Foundry VTT chat input, with browser and optional external HTTP STT providers.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "cyy1133"
+    }
+  ],
+  "compatibility": {
+    "minimum": "12",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/module.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "ko",
+      "name": "Korean",
+      "path": "lang/ko.json"
+    }
+  ],
+  "url": "https://github.com/cyy1133/FVTT-Voice2Text",
+  "manifest": "https://github.com/cyy1133/FVTT-Voice2Text/releases/latest/download/module.json",
+  "download": "https://github.com/cyy1133/FVTT-Voice2Text/releases/download/v0.1.0/speech-to-text-fvtt-0.1.0.zip",
+  "readme": "README.md",
+  "license": "LICENSE"
+}
