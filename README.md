@@ -72,3 +72,8 @@ game.modules.get("speech-to-text-fvtt").api.start();
 game.modules.get("speech-to-text-fvtt").api.stop();
 game.modules.get("speech-to-text-fvtt").api.insertText("hello");
 ```
+
+## 라이선스
+
+cyy1133이 작성한 코드와 문서에는 [MIT + No Capture 라이선스(MITNC-1.1)](LICENSE)가 적용됩니다.
+제3자 자료에는 각 권리자의 이용 조건이 적용됩니다.
